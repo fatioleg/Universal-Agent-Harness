@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="docs/mphyschem_logo.png" alt="MPhysChem Lab" width="76" />&nbsp;&nbsp;&nbsp;<img src="docs/cemol_logo.png" alt="CEMOL — Centro de Estabilidade Biomolecular do Cerrado" width="76" />
+
+</div>
+
 # Universal Agent Harness
 
 > Meta-arquitetura versionada para configurar o menor harness robusto
@@ -997,3 +1003,15 @@ relacionadas e documentação de plataforma) está em
 Esta meta-arquitetura é distribuída para reutilização.
 Verifique o arquivo `LICENSE` (se presente) ou entre em contato
 para termos específicos.
+
+---
+
+<div align="center">
+
+<img src="docs/mphyschem_logo.png" alt="MPhysChem Lab" width="120" />&nbsp;&nbsp;&nbsp;<img src="docs/cemol_logo.png" alt="CEMOL — Centro de Estabilidade Biomolecular do Cerrado" width="120" />
+
+<br />
+
+**MPhysChem Lab** · **CEMOL — Centro de Estabilidade Biomolecular do Cerrado (UEG)**
+
+</div>
